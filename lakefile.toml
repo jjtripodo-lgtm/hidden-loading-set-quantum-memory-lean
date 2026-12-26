@@ -1,0 +1,19 @@
+name = "Matching"
+defaultTargets = ["Matching", "Solution"]
+moreLeanArgs = ["--trust=0", "-j1"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Matching"
+globs = ["Matching.+"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+moreLeanArgs = ["-DwarningAsError=false"]

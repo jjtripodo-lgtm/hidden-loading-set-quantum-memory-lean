@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Matching.C1",
+    "Matching.C2",
+    "Matching.T1",
+    "Matching.T2",
+    "Matching.T3",
+    "Matching.T4",
+    "Matching.Q1",
+    "Matching.Q2",
+    "Matching.Q3",
+    "Matching.Q4",
+    "Matching.Q5",
+    "Matching.MAIN"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

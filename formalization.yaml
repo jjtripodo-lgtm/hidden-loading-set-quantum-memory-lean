@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: "Exact quantum memory with a hidden loading set: The maximum-matching law"
+  description: "For a covered set family on d sites, where the quantum loading state conceals the loaded set on average and exact independent flip commands precede a single-site query, the optimum output dimension is 2^(d-nu(G)); the classical optimum is 2^d. G connects sites never co-loaded and nu is maximum matching size."
+  authors:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  responsible_maintainers:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  license: Apache-2.0
+classification:
+  arxiv:
+  - quant-ph
+  - cs.IT
+  msc2020:
+  - 81P45
+  - 94A40
+  - 05C70
+sources:
+- title: "Exact quantum memory with a hidden loading set: The maximum-matching law"
+  authors:
+  - John Tripodo
+  relationship: formalizes
+  type: paper
+- title: "Private information retrieval"
+  authors:
+  - B. Chor
+  - O. Goldreich
+  - E. Kushilevitz
+  - M. Sudan
+  relationship: background
+- title: "On quantum advantage in information theoretic single-server PIR"
+  id: arXiv:1902.09768
+  relationship: background
+- title: "Optimal lower bounds for quantum automata and random access codes"
+  id: arXiv:quant-ph/9904093
+  relationship: background
+automation:
+  methods:
+  - method: agent
+    framework: AI-assisted research and Lean formalization
+    models: []
+    tool_setup: "Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  notes: "AI systems assisted derivation, formalization and drafting under John Tripodo's direction."
+fidelity:
+  divergences: "Exact finite model only, as stated in Matching.Defs.lean. The standalone sign-symmetric graph-algebra formulation, noisy extensions and thermodynamic interpretation are not separate formal endpoints."
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: "Full standalone solution Lake build and twelve standard-only axiom reports passed locally; all twelve target theorem headers independently match the original statement lock. The protected Comparator is not yet verified; local host refused Bubblewrap. No human referee report or registry decision is claimed."
+alignment:
+  namespace: Matching
+  statements:
+  - source: "Theorem 1: classical converse"
+    lean: Matching.C1
+    module: Solution
+    status: proved
+  - source: "Theorem 1: classical achievability"
+    lean: Matching.C2
+    module: Solution
+    status: proved
+  - source: "Theorem 1: optimal quantum dimension, converse and achievability"
+    lean: Matching.MAIN
+    module: Solution
+    status: proved
+formalization:
+  language: Lean 4
+  toolchain: leanprover/lean4:v4.36.0
+  mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
